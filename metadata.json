@@ -1,0 +1,6 @@
+{
+  "name": "FinFlow P2P – Procure-to-Pay Finance (Simulation)",
+  "description": "Educational SAP S/4HANA Finance (FICO) Procure-to-Pay simulation covering Master Data, Purchase Orders with Budget Check, Goods Receipts, 3-Way Match Supplier Invoices, Payment Runs, Journal Entries, AP Ageing, and Budget vs Actual reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
